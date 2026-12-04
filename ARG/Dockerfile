@@ -5,3 +5,4 @@ ARG course="docker" \
     duration="10hrs"
 
 RUN echo "course is: ${course}, Trainer is: ${trainer}, Duration is: ${duration}"
+CMD ["sleep", "200"]
